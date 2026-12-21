@@ -55,6 +55,7 @@ Memory for continuously integrating observations of a physical environment, incl
 - **Point3R: Streaming 3D Reconstruction with Explicit Spatial Pointer Memory** — *NeurIPS 2025* · [Paper](https://arxiv.org/abs/2507.02863) · [Code](https://github.com/YkiWu/Point3R) · [Project](https://ykiwu.github.io/Point3R/)  
   Uses pointer-based spatial memory for streaming reconstruction.
 - **LONG3R: Long Sequence Streaming 3D Reconstruction** — *ICCV 2025* · [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Chen_LONG3R_Long_Sequence_Streaming_3D_Reconstruction_ICCV_2025_paper.pdf)  
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
   Addresses reconstruction from long sequential image streams.
 
 ### Recurrent and Latent State
